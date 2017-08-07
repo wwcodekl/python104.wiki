@@ -22,9 +22,10 @@ The key idea of a unit test - testing a component in isolation - extends in some
 * Touch the file system, except perhaps to load some initial test data or a fixture
 
 **Third Party Test Framework**  
-The two most used are:- 
+The most common are:- 
 * [py.test](https://docs.pytest.org/en/latest/)
 * [nose](http://nose.readthedocs.io/en/latest/)
+* [doctest](https://pymotw.com/2/doctest/)
 
 **The Real Value of Unit Tests**  
 If your automated tests are segmented in terms of unit tests, you probably have a build environment in which **they can independently run**. The point of the restrictions on unit tests is so they run very fast. Ideally, **all unit tests run in less than one minute** total on your development machine. Even better if it is under a dozen seconds. This allows you to **run them early and often as you develop**, quickly discovering if your changes break some other part of the system.
