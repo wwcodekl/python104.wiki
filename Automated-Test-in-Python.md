@@ -29,7 +29,7 @@ The two most used are:-
 **The Real Value of Unit Tests**  
 If your automated tests are segmented in terms of unit tests, you probably have a build environment in which **they can independently run**. The point of the restrictions on unit tests is so they run very fast. Ideally, **all unit tests run in less than one minute** total on your development machine. Even better if it is under a dozen seconds. This allows you to **run them early and often as you develop**, quickly discovering if your changes break some other part of the system.
 
-**Credits:-   **
+Credits:-  
 * https://powerfulpython.com/blog/automated-tests-types-for-python/
 * https://jeffknupp.com/blog/2013/12/09/improve-your-python-understanding-unit-testing/
 * https://docs.python.org/3/library/unittest.html
